@@ -1,0 +1,27 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ─── Environnement virtuel ────────────────────────────────
+.venv/
+venv/
+env/
+
+# ─── Caches ───────────────────────────────────────────────
+.mplcache/
+
+# ─── Sorties générées ─────────────────────────────────────
+output/
+
+# ─── IDE / éditeurs ───────────────────────────────────────
+.idea/
+.vscode/
+
+# ─── Config locale Claude Code (chemins machine-spécifiques) ─
+.claude/
+
+# ─── Système ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
